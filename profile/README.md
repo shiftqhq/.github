@@ -11,11 +11,9 @@ Wir übernehmen Softwareprojekte oder verstärken Teams, mit erfahrenen Engineer
 
 **Eigene Produkte**
 
-| | |
-|---|---|
-| [fanXXL](https://fanxxl.com) | Plattform für Teamsport-Händler und Veredler |
-| [qart.chat](https://qart.chat) | KI-Shopping-Assistent für Onlineshops |
-| [Mein Darija](https://my-darija.app) | Lern-App für marokkanisches Arabisch |
-| [mywelldays](https://mywelldays.de) | Private Saunen und Wellness-Orte, stundenweise |
+- [fanXXL](https://fanxxl.com) – Plattform für Teamsport-Händler und Veredler
+- [qart.chat](https://qart.chat) – KI-Shopping-Assistent für Onlineshops
+- [Mein Darija](https://my-darija.app) – Lern-App für marokkanisches Arabisch
+- [mywelldays](https://mywelldays.de) – Private Saunen und Wellness-Orte, stundenweise
 
 [shiftq.one](https://shiftq.one) · [hello@shiftq.one](mailto:hello@shiftq.one)
