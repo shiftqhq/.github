@@ -15,6 +15,6 @@ Wir übernehmen Softwareprojekte oder verstärken Teams, mit erfahrenen Engineer
 - [qart.chat](https://qart.chat) – KI-Shopping-Assistent für Onlineshops
 - [Mein Darija](https://my-darija.app) – Lern-App für marokkanisches Arabisch
 - [mywelldays](https://mywelldays.de) – Private Saunen und Wellness-Orte, stundenweise
-- [Kostbar](https://kostbar.cloud) – Geräte, Verträge und Kündigungsfristen für kleine Firmen
+- [Kostbar](https://kostbar.cloud) – Geräte, Verträge und Kündigungsfristen an einem Ort
 
 [shiftq.one](https://shiftq.one) · [hello@shiftq.one](mailto:hello@shiftq.one)
